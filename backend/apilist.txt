@@ -1,0 +1,60 @@
+UserRoute
+
+
+http://localhost:5000/user/register 
+ 
+http://10.200.52.27:5000/user/register
+
+https://tochayan.in/user/register 
+
+method = post
+data =  name, email, password, phone
+
+
+
+http://localhost:5000/user/login
+
+http://10.200.52.27:5000/user/login
+
+https://tochayan.in/user/login
+
+method = post
+data = email, password
+
+
+
+http://localhost:5000/user/profile
+http://10.200.52.27:5000/user/profile
+
+https://tochayan.in/user/profile
+
+http://localhost:5000/user/updateProfile
+http://10.200.52.27:5000/user/updateProfile
+
+https://tochayan.in/user/updateProfile
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+http://localhost:5000/room/rooms  browser a test ar time a or postman a
+
+method: get
+
+
+
+http://10.200.52.27:5000/room/register mobile a frontend run kore testing karo 
+
+https://tochayan.in/room/register jodi backend hosting a tola hoy
+
+route = post
+data =  name, email, password, phone
